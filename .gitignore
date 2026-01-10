@@ -1,0 +1,135 @@
+# 忽略 wandb 的所有日志和运行数据
+wandb/
+
+# 忽略所有 log 文件
+*.log
+
+# 忽略模型权重和大型二进制文件
+*.onnx
+*.npz
+events.out.tfevents.*
+
+# 忽略编辑器私有配置
+.cursor/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Python 相关
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.hypothesis/
+
+# 虚拟环境
+venv/
+env/
+ENV/
+.venv
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*.ipynb
+
+# 3D模型和资源文件
+*.STL
+*.stl
+*.obj
+*.mtl
+*.dae
+*.fbx
+*.blend
+*.blend1
+
+# 模型权重和检查点
+*.bvh
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.pb
+*.tflite
+
+# XML 文件（机器人配置文件等）
+# 注意：如果需要保留某些重要的 XML 配置文件，可以使用 `git add -f <文件路径>` 强制添加
+*.xml
+
+# 数据文件（CSV 数据文件）
+# 注意：如果需要保留某些重要的 CSV 配置文件，可以使用 `git add -f <文件路径>` 强制添加
+source/motion/**/*.csv
+RetargetData/**/*.csv
+*.tsv
+*.parquet
+*.feather
+
+# 压缩文件（如果不想上传）
+*.zip
+*.tar
+*.tar.gz
+*.rar
+*.7z
+
+# 日志和输出目录
+logs/
+outputs/
+*.log
+*.out
+
+# 临时文件
+*.tmp
+*.bak
+*.cache
+*.swp
+*~
+
+# 系统文件
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# 编译文件
+*.o
+*.a
+*.lib
+*.dll
+*.dylib
+
+# 配置文件（如果包含敏感信息）
+.env
+.env.local
+*.key
+*.pem
